@@ -1,0 +1,55 @@
+@charset "utf-8";
+
+body {
+	background-color: crimson;
+}
+
+h1 {
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+	color: navy;
+	text-shadow: 2px 2px 5px yellow;
+}
+
+h2 {
+  font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+  color: navy;
+  text-shadow: 2px 2px 5px yellow;
+}
+
+h3 {
+	color: white;
+	text-shadow: 2px 2px 5px yellow;
+}
+
+img {
+  border-radius: 50%;
+  border: outset;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: crimson;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
